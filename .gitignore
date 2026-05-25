@@ -1,0 +1,29 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local server / debugging artifacts
+.playwright-mcp/
+*.log
+
+# Not part of this project — unrelated tooling/cloned folders
+superpowers-main/
+agent-skills-main/
+bencium-marketplace-main/
+ui-ux-pro-max-skill-main/
+
+# Stray screenshots
+smoke-*.png
+v[0-9]-*.png
+fade-*.png
+fix-*.png
+multi-*.png
+m[0-9]-*.png
+diagnose-*.png
+reserve-*.png
+
+# Local build outputs (used only to drag-drop into GitHub web UI)
+deploy/
+deploy-flat/
