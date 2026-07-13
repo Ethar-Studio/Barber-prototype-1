@@ -224,6 +224,10 @@ body::after{
 .hero__headline .word:nth-child(2) > span{ animation-delay: .24s; }
 .hero__headline .word:nth-child(3) > span{ animation-delay: .36s; font-style: italic; font-weight:300; }
 [lang="ar"] .hero__headline .word:nth-child(3) > span{ font-style:normal; font-weight:500; color:var(--mute); }
+/* Arabic descenders (the ق tail, the dot under بك.) fall below the baseline and
+   were clipped by the .word overflow:hidden reveal box. Give them room inside the
+   clip box, then pull the next line back up so the tight stacking is unchanged. */
+[lang="ar"] .hero__headline .word{ padding-block-end:.22em; margin-block-end:-.22em; }
 
 .hero__sub{
   max-width: 38ch;

@@ -5,7 +5,7 @@ import { services, barbers, nextDays, slotsForDate, CURRENCY } from './data.js';
    State
    ============================================================ */
 const state = {
-  lang: localStorage.getItem('lang') || 'en',
+  lang: localStorage.getItem('langChosen') || 'ar',
   step: 1,
   serviceIds: [],   // multi-select
   barberId: null,
@@ -53,11 +53,11 @@ function applyLanguage() {
   renderTimeGrid();
   renderSummary();
   renderMine();
-  localStorage.setItem('lang', state.lang);
 }
 
 function setLanguage(lang) {
   if (state.lang === lang) return;
+  localStorage.setItem('langChosen', lang);
   document.body.classList.add('lang-fading');
   setTimeout(() => {
     state.lang = lang;
